@@ -663,6 +663,28 @@ header{position:sticky;top:0} html{scroll-padding-top:150px}.gs-top{text-align:c
 }
 #werkwijze .story-grid > * { min-width: 0; }
 </style>
+<style>
+/* Het bestaande label in de interactieve woning krijgt een korte naam. */
+.house-hotspots { container-type: inline-size; }
+.house-hotspots .gs-flat-roof-label {
+  position: absolute;
+  left: 27.9897%;
+  top: 46.996%;
+  width: 21.977%;
+  height: 3.540%;
+  display: grid;
+  place-items: center;
+  background: #081c13;
+  color: #f8faf6;
+  border-radius: 0.3cqw;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 1.75cqw;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+</style>
 </head>
 <body>
 <header id="home"><div class="gs-top">24/7 bereikbaar · <a href="tel:+31641285718">06-41 28 57 18</a></div>
@@ -698,6 +720,7 @@ header{position:sticky;top:0} html{scroll-padding-top:150px}.gs-top{text-align:c
 </button>
 <button aria-label="Meer informatie over platte daken" class="hotspot hs-plat" data-service="plat">
 </button>
+<span class="gs-flat-roof-label" aria-hidden="true">Platte daken</span>
 <button aria-label="Meer informatie over dakgoten" class="hotspot hs-dakgoten" data-service="dakgoten">
 </button>
 <button aria-label="Meer informatie over zinkwerk" class="hotspot hs-zink" data-service="zink">
